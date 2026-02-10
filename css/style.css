@@ -1,0 +1,83 @@
+:root {
+  --primary-color: #00b894;
+  --bg-color: #f0f2f5;
+  --text-dark: #2d3436;
+}
+
+body {
+  font-family: 'Inter', -apple-system, sans-serif;
+  background-color: var(--bg-color);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.card {
+  background: white;
+  padding: 2rem;
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+  width: 350px;
+}
+
+h2 {
+  margin-top: 0;
+  color: var(--text-dark);
+  text-align: center;
+}
+
+.input-group {
+  margin-bottom: 1.5rem;
+}
+
+label {
+  display: block;
+  font-size: 0.85rem;
+  color: #636e72;
+  margin-bottom: 0.5rem;
+}
+
+input, select {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #dfe6e9;
+  border-radius: 10px;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+input:focus {
+  border-color: var(--primary-color);
+}
+
+.result-box {
+  background: #2d3436;
+  color: white;
+  padding: 1.5rem;
+  border-radius: 15px;
+  text-align: center;
+  margin-top: 1rem;
+}
+
+.result-box .label {
+  margin: 0;
+  font-size: 0.8rem;
+  opacity: 0.8;
+}
+
+.result-box .value {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: var(--primary-color);
+  display: block;
+  margin: 5px 0;
+}
+
+.profit-label {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #fab1a0;
+}
